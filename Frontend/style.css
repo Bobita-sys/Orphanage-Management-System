@@ -1,0 +1,500 @@
+/* ==========================================================================
+   High-Energy Pastel Color Palette System
+   ========================================================================== */
+:root {
+    /* The Golden Glow Palette */
+    --gold-bg: #FFFDF7;
+    --buttercup: #FFE066;
+    --buttercup-hover: #F2D044;
+    --coral-fizz: #FF8E72;
+    --coral-fizz-hover: #E87A5E;
+    
+    /* The Ocean & Citrus Palette */
+    --ocean-bg: #F4FBFF;
+    --sky-blue: #6EC1E4;
+    --sky-blue-hover: #58ADC0;
+    --spearmint: #70E4BA;
+    --spearmint-dark: #1E8E68;
+    
+    /* The Joyful Carnival Palette */
+    --carnival-bg: #FAFAFF;
+    --sugar-plum: #FF70A6;
+    --sugar-plum-hover: #E65A8F;
+    
+    /* High-Contrast Charcoal Base Text */
+    --slate-charcoal: #2D3748;
+    --body-muted: #4A5568;
+}
+
+/* ==========================================================================
+   Typography (Times New Roman) & Readability Enhancements
+   ========================================================================== */
+body, 
+h1, h2, h3, h4, h5, h6, 
+p, span, button, input, select, textarea, 
+.navbar-brand, .nav-link, table {
+    font-family: 'Times New Roman', Times, serif !important;
+}
+
+body {
+    color: var(--slate-charcoal);
+    background-color: var(--gold-bg);
+    line-height: 1.65;
+}
+
+.card-heading {
+    font-weight: 700;
+    color: var(--slate-charcoal);
+}
+
+.card-desc {
+    color: var(--body-muted);
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.section-subtitle {
+    color: var(--body-muted);
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+/* Announcement Header */
+.top-banner {
+    background-color: #FFF3C4;
+    color: #7A4E00;
+    border-bottom: 2px solid #FFE066;
+}
+
+/* ==========================================================================
+   Navbar & Fixed Link Alignment
+   ========================================================================== */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.brand-text {
+    color: #4A90E2;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.brand-logo {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.navbar-brand:hover .brand-logo {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+.nav-link {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--slate-charcoal) !important;
+    white-space: nowrap !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--coral-fizz) !important;
+}
+
+/* ==========================================================================
+   Hero Section with Sky Gradient & Floating Animations
+   ========================================================================== */
+.hero-section {
+    background: linear-gradient(135deg, #4A90E2 0%, #6EC1E4 50%, #70E4BA 100%);
+    padding: 95px 0 150px 0;
+}
+
+.hero-content {
+    z-index: 5;
+}
+
+.text-shadow {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.text-shadow-sm {
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
+.cloud-bottom-divider {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    z-index: 4;
+}
+
+.cloud-bottom-divider svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 90px;
+}
+
+/* Cloud Floating Animations */
+.floating-cloud {
+    position: absolute;
+    z-index: 2;
+    animation: driftClouds 22s infinite alternate ease-in-out;
+}
+
+.cloud-left { top: 25px; left: 3%; }
+.cloud-right { top: 45px; right: 4%; animation-duration: 28s; }
+
+@keyframes driftClouds {
+    0% { transform: translateX(0px); }
+    100% { transform: translateX(45px); }
+}
+
+/* Flying Birds */
+.bird {
+    position: absolute;
+    z-index: 3;
+    animation: flyAcross 20s linear infinite;
+}
+
+.bird-1 { top: 12%; left: -50px; }
+.bird-2 { top: 26%; left: -80px; animation-delay: 5s; animation-duration: 25s; }
+.bird-3 { top: 20%; left: -120px; animation-delay: 9s; animation-duration: 30s; }
+
+@keyframes flyAcross {
+    0% { transform: translate(0vw, 0px) scale(0.9); opacity: 0; }
+    10% { opacity: 0.85; }
+    90% { opacity: 0.85; }
+    100% { transform: translate(115vw, -35px) scale(1.1); opacity: 0; }
+}
+
+/* ==========================================================================
+   Theme Section Backgrounds
+   ========================================================================== */
+.palette-golden { background-color: var(--gold-bg); }
+.palette-ocean { background-color: var(--ocean-bg); }
+.palette-carnival { background-color: var(--carnival-bg); }
+
+/* ==========================================================================
+   Vibrant Glowing Cards & Animations
+   ========================================================================== */
+.card-pop {
+    border-radius: 22px;
+    border: none;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.card-pop:hover {
+    transform: translateY(-8px);
+}
+
+.card-coral-glow {
+    background-color: #FFF2EE;
+    border: 2px solid #FFD1C7 !important;
+    box-shadow: 0 10px 25px rgba(255, 142, 114, 0.18);
+}
+.card-coral-glow:hover {
+    box-shadow: 0 16px 32px rgba(255, 142, 114, 0.28);
+}
+
+.card-sky-glow {
+    background-color: #EBF7FC;
+    border: 2px solid #C4E9F7 !important;
+    box-shadow: 0 10px 25px rgba(110, 193, 228, 0.18);
+}
+.card-sky-glow:hover {
+    box-shadow: 0 16px 32px rgba(110, 193, 228, 0.28);
+}
+
+.card-spearmint-glow {
+    background-color: #EEFAF5;
+    border: 2px solid #B8F2DC !important;
+    box-shadow: 0 10px 25px rgba(112, 228, 186, 0.18);
+}
+.card-spearmint-glow:hover {
+    box-shadow: 0 16px 32px rgba(112, 228, 186, 0.28);
+}
+
+.card-buttercup-glow {
+    background-color: #FFFBEB;
+    border: 2px solid #FFEAA0 !important;
+    box-shadow: 0 10px 25px rgba(255, 224, 102, 0.22);
+}
+.card-buttercup-glow:hover {
+    box-shadow: 0 16px 32px rgba(255, 224, 102, 0.35);
+}
+
+.card-sugar-glow {
+    background-color: #FFF0F6;
+    border: 2px solid #FFC2D8 !important;
+    box-shadow: 0 10px 25px rgba(255, 112, 166, 0.18);
+}
+.card-sugar-glow:hover {
+    box-shadow: 0 16px 32px rgba(255, 112, 166, 0.28);
+}
+
+.card-white-solid {
+    background-color: #ffffff;
+    border: 2px solid #E2E8F0 !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Icon Elements */
+.icon-circle {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.9rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.check-icon, .contact-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Badges & Section Titles */
+.section-title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 800;
+    color: var(--slate-charcoal);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 4px;
+    background-color: var(--buttercup);
+    bottom: -8px;
+    left: 20%;
+    border-radius: 4px;
+}
+.section-title.text-start::after { left: 0; }
+
+.price-text {
+    font-size: 2.4rem;
+    font-weight: 800;
+}
+
+/* Palette Background Classes */
+.bg-buttercup { background-color: var(--buttercup) !important; }
+.bg-coral-fizz { background-color: var(--coral-fizz) !important; }
+.bg-sky-blue { background-color: var(--sky-blue) !important; }
+.bg-spearmint { background-color: var(--spearmint) !important; }
+.bg-sugar-plum { background-color: var(--sugar-plum) !important; }
+
+/* Text Palette Classes */
+.text-coral-fizz { color: #E85A3C !important; }
+.text-sky-blue { color: #2B8EB5 !important; }
+.text-spearmint-dark { color: #167A58 !important; }
+.text-sugar-plum { color: #D6286B !important; }
+
+/* Badges */
+.badge-coral-fizz { background-color: #FF8E72; color: #ffffff; font-weight: 700; border-radius: 20px; }
+.badge-buttercup { background-color: #FFE066; color: #5C3D00; font-weight: 800; border-radius: 20px; }
+.badge-spearmint { background-color: #70E4BA; color: #0C4E36; font-weight: 700; border-radius: 20px; }
+.badge-sky { background-color: #6EC1E4; color: #ffffff; font-weight: 700; border-radius: 20px; }
+.badge-sugar-plum { background-color: #FF70A6; color: #ffffff; font-weight: 700; border-radius: 20px; }
+
+.card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.pulse-badge {
+    animation: badgeGlow 3s infinite alternate ease-in-out;
+}
+
+@keyframes badgeGlow {
+    0% { transform: scale(1); box-shadow: 0 0 0 rgba(255, 142, 114, 0.4); }
+    100% { transform: scale(1.04); box-shadow: 0 0 16px rgba(255, 142, 114, 0.8); }
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+    border-radius: 25px;
+    font-weight: 700;
+    padding: 8px 24px;
+    transition: all 0.25s ease;
+    border: none;
+}
+
+.shadow-hover:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.btn-buttercup {
+    background-color: var(--buttercup);
+    color: #4D3300;
+}
+.btn-buttercup:hover {
+    background-color: var(--buttercup-hover);
+    color: #4D3300;
+}
+
+.btn-coral {
+    background-color: var(--coral-fizz);
+    color: #ffffff;
+}
+.btn-coral:hover {
+    background-color: var(--coral-fizz-hover);
+    color: #ffffff;
+}
+
+.btn-sky {
+    background-color: var(--sky-blue);
+    color: #ffffff;
+}
+.btn-sky:hover {
+    background-color: var(--sky-blue-hover);
+    color: #ffffff;
+}
+
+.btn-spearmint {
+    background-color: var(--spearmint);
+    color: #0C4E36;
+}
+.btn-spearmint:hover {
+    background-color: #5CD4A8;
+    color: #0C4E36;
+}
+
+.btn-outline-custom {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+.btn-outline-custom:hover {
+    background-color: #ffffff;
+    color: var(--slate-charcoal);
+}
+
+/* ==========================================================================
+   Gallery Frames
+   ========================================================================== */
+.gallery-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+.gallery-frame:hover {
+    transform: scale(1.03);
+}
+
+.gallery-frame img {
+    border-radius: 16px;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.border-plum { border: 4px solid var(--sugar-plum); }
+.border-buttercup { border: 4px solid var(--buttercup); }
+.border-sky { border: 4px solid var(--sky-blue); }
+
+.gallery-tag {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    padding: 6px 16px;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Forms & DBMS Tables
+   ========================================================================== */
+.form-control, .form-select {
+    border-radius: 12px;
+    border: 2px solid #CBD5E1;
+    padding: 10px 16px;
+    background-color: #ffffff;
+    color: var(--slate-charcoal);
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--sky-blue);
+    box-shadow: 0 0 0 4px rgba(110, 193, 228, 0.3);
+}
+
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+.custom-table thead th {
+    border: none;
+    color: var(--body-muted);
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.custom-table tbody tr {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+.custom-table tbody tr:hover {
+    transform: scale(1.01);
+}
+.custom-table tbody td {
+    border: none;
+    padding: 15px 18px;
+    font-size: 1.1rem;
+}
+
+/* Nav Pills */
+.nav-pills .nav-link {
+    color: var(--slate-charcoal);
+    font-weight: 700;
+    border-radius: 20px;
+    padding: 9px 22px;
+    font-size: 1.1rem;
+    background-color: #ffffff;
+    border: 2px solid #E2E8F0;
+    transition: all 0.2s ease;
+}
+.nav-pills .nav-link.active {
+    background-color: var(--sky-blue);
+    color: #ffffff;
+    border-color: var(--sky-blue);
+    box-shadow: 0 4px 12px rgba(110, 193, 228, 0.35);
+}
+
+.footer-custom {
+    background-color: var(--gold-bg);
+    border-top: 2px solid #E2E8F0;
+}
+
+.auth-page {
+    min-height: calc(100vh - 58px);
+    background-color: var(--ocean-bg);
+}
+
+.auth-card {
+    max-width: 480px;
+    margin: 0 auto;
+}

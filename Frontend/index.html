@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeHaven - Child Care System</title>
+    
+    <!-- Bootstrap 5 CSS & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-banner text-center py-2">
+        <small class="fw-bold"><i class="bi bi-heart-pulse-fill me-1 text-danger"></i> Bring joy to a child's life: Host a workshop or sponsor a nutritious meal today!</small>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-xl sticky-top">
+        <div class="container-fluid px-lg-5">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <!-- Custom Vector Logo -->
+    
+    <svg class="brand-logo" viewBox="0 0 100 100" width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <!-- Radial Gradient for Balloon Depth & 3D Shading -->
+            <radialGradient id="balloonGrad" cx="35%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#72B5FF" />
+                <stop offset="45%" stop-color="#4A90E2" />
+                <stop offset="100%" stop-color="#216BC4" />
+            </radialGradient>
+            <!-- Soft Warm Glow for the Sun / Home Ring -->
+            <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFF8E0" />
+                <stop offset="85%" stop-color="#FFE066" />
+                <stop offset="100%" stop-color="#F4B942" />
+            </radialGradient>
+        </defs>
+
+        <!-- Warm Sunshine Circular Background -->
+        <circle cx="50" cy="50" r="46" fill="url(#sunHalo)" stroke="#F4B942" stroke-width="2.5" />
+
+        <!-- Architectural Home Shelter Structure (Clean Sky Blue) -->
+        <!-- Chimney -->
+        <path d="M 67 30 L 67 21 L 73 21 L 73 35 Z" fill="#4A90E2" opacity="0.9" />
+        <!-- Roof Gable -->
+        <path d="M 18 45 L 50 18 L 82 45 L 75 45 L 50 24 L 25 45 Z" fill="#4A90E2" />
+        <!-- Walls -->
+        <path d="M 28 44 L 28 78 L 72 78 L 72 44" fill="none" stroke="#4A90E2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Fresh Mint Hill Base -->
+        <path d="M 23 78 Q 50 71 77 78" fill="none" stroke="#70E4BA" stroke-width="4" stroke-linecap="round" />
+        <path d="M 24 78 Q 50 73 76 78" fill="none" stroke="#48BB78" stroke-width="1.8" stroke-linecap="round" />
+
+        <!-- Natural Ribbon String (Connecting child's hand to balloon) -->
+        <path d="M 43 55 Q 52 49 48 42 T 58 35" fill="none" stroke="#4A90E2" stroke-width="1.8" stroke-linecap="round" />
+
+        <!-- Realistic Heart Balloon (Shape matching reference) -->
+        <!-- Balloon Body -->
+        <path d="M 58 34 
+                C 53 29, 44 26, 44 19 
+                C 44 13.5, 49 9.5, 55 10 
+                C 58 10.3, 61 12, 63 15 
+                C 65 12, 68 10.3, 71 10 
+                C 77 9.5, 82 13.5, 82 19 
+                C 82 26, 73 29, 68 34 
+                L 63 38 Z" 
+            fill="url(#balloonGrad)" />
+        
+        <!-- Balloon Tie-Knot -->
+        <polygon points="61,38 65,38 64,41 62,41" fill="#216BC4" />
+
+        <!-- Realistic Specular Highlight (Reflection on upper curve) -->
+        <path d="M 48 16 C 48 13, 51 11.5, 54 11.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.65" />
+
+        <!-- Organic Child Silhouette (Side-profile holding string) -->
+        <!-- Head with subtle nose/forehead contour & hair tuft -->
+        <path d="M 37 45 C 37 42, 43 42, 43 45 C 44 47, 43 50, 40 50 C 37 50, 36 47, 37 45 Z" fill="#2D3748" />
+        <!-- Neck & Torso in a slight forward posture looking upward -->
+        <path d="M 39 50 C 36 53, 35 57, 35 62 L 35 73 L 39 73 L 40 66 L 41 73 L 44 73 L 44 60 C 44 55, 42 52, 39 50 Z" fill="#2D3748" />
+        <!-- Upraised Arm reaching out to hold the ribbon -->
+        <path d="M 40 53 Q 44 52 45 54" fill="none" stroke="#2D3748" stroke-width="2.6" stroke-linecap="round" />
+    </svg>
+                <span class="brand-text">HopeHaven</span>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-xl-3 gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Life at Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#adoption">Adoption</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#donation">Donate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#engage">Volunteer & Visit</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-xl-2">
+                        <a class="btn btn-buttercup btn-sm px-3 text-nowrap" href="login.html">
+                            <i class="bi bi-person-circle me-1"></i> Sign In
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-white position-relative overflow-hidden">
+        <!-- Animated Flying Birds -->
+        <svg class="bird bird-1" viewBox="0 0 50 30" width="36" height="22">
+            <path d="M 0 15 Q 15 0 25 15 Q 35 0 50 15 Q 35 8 25 18 Q 15 8 0 15 Z" fill="#2D3748" />
+        </svg>
+        <svg class="bird bird-2" viewBox="0 0 50 30" width="28" height="18">
+            <path d="M 0 15 Q 15 0 25 15 Q 35 0 50 15 Q 35 8 25 18 Q 15 8 0 15 Z" fill="#2D3748" />
+        </svg>
+        <svg class="bird bird-3" viewBox="0 0 50 30" width="22" height="14">
+            <path d="M 0 15 Q 15 0 25 15 Q 35 0 50 15 Q 35 8 25 18 Q 15 8 0 15 Z" fill="#2D3748" />
+        </svg>
+
+        <!-- Floating Cloud Vectors -->
+        <div class="floating-cloud cloud-left">
+            <svg viewBox="0 0 120 60" width="140" fill="rgba(255, 255, 255, 0.45)">
+                <path d="M 20 45 Q 10 45 10 35 Q 10 25 25 25 Q 30 10 45 12 Q 60 5 75 18 Q 90 12 100 25 Q 115 28 110 45 Z" />
+            </svg>
+        </div>
+        <div class="floating-cloud cloud-right">
+            <svg viewBox="0 0 120 60" width="170" fill="rgba(255, 255, 255, 0.4)">
+                <path d="M 20 45 Q 10 45 10 35 Q 10 25 25 25 Q 30 10 45 12 Q 60 5 75 18 Q 90 12 100 25 Q 115 28 110 45 Z" />
+            </svg>
+        </div>
+
+        <div class="container position-relative hero-content">
+            <span class="badge badge-coral-fizz px-3 py-2 mb-3 fs-6 pulse-badge">A Safe Harbor for Growing Dreams</span>
+            <h1 class="display-4 fw-bold mb-3 text-shadow">Spreading Smiles, Building Brighter Futures</h1>
+            <p class="lead col-lg-8 mx-auto mb-4 text-shadow-sm">Empowering every child with education, holistic healthcare, emotional security, and a warm family environment.</p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#donation" class="btn btn-buttercup btn-lg shadow-hover">Make a Donation</a>
+                <a href="#engage" class="btn btn-outline-custom btn-lg shadow-hover">Plan a Visit or Workshop</a>
+            </div>
+        </div>
+
+        <!-- Cloud SVG Bottom Mask -->
+        <div class="cloud-bottom-divider">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,32 C120,70 240,10 360,45 C480,80 600,20 720,55 C840,90 960,30 1080,60 C1200,90 1320,35 1440,50 L1440,120 L0,120 Z" fill="#FFFDF7"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- SECTION 1: Golden Glow Palette (About Us) -->
+    <section id="about" class="py-5 palette-golden">
+        <div class="container text-center">
+            <h2 class="section-title">About Our Sanctuary</h2>
+            <p class="section-subtitle col-lg-7 mx-auto mb-5">We are dedicated to rescuing and nurturing underprivileged and abandoned children, empowering them to become confident, flourishing individuals.</p>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-pop card-coral-glow h-100 p-4">
+                        <div class="icon-circle bg-coral-fizz text-white mx-auto">
+                            <i class="bi bi-shield-heart-fill"></i>
+                        </div>
+                        <h3 class="mt-3 card-heading">Loving Shelter</h3>
+                        <p class="card-desc">A secure home with 24/7 medical supervision, nutritious meals, and genuine maternal care.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pop card-sky-glow h-100 p-4">
+                        <div class="icon-circle bg-sky-blue text-white mx-auto">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+                        <h3 class="mt-3 card-heading">Quality Education</h3>
+                        <p class="card-desc">English schooling, STEM tuitions, computer literacy, and digital skill enhancement.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pop card-spearmint-glow h-100 p-4">
+                        <div class="icon-circle bg-spearmint text-dark mx-auto">
+                            <i class="bi bi-emoji-smile-fill"></i>
+                        </div>
+                        <h3 class="mt-3 card-heading">Holistic Growth</h3>
+                        <p class="card-desc">Arts, sports, theatre, and developmental summer camps building confidence and joy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Joyful Carnival Palette (Life at Home / Gallery) -->
+    <section id="gallery" class="py-5 palette-carnival">
+        <div class="container text-center">
+            <span class="badge badge-sugar-plum px-3 py-2 mb-2">Moments of Sunshine</span>
+            <h2 class="section-title">Life Inside HopeHaven</h2>
+            <p class="section-subtitle mb-4">Glimpses of daily laughter, classroom adventures, and creative milestones.</p>
+            
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-frame border-plum">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&auto=format&fit=crop&q=60" class="img-fluid" alt="Study session">
+                        <div class="gallery-tag badge-sugar-plum">Study & Reading Room</div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-frame border-buttercup">
+                        <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=600&auto=format&fit=crop&q=60" class="img-fluid" alt="Playtime">
+                        <div class="gallery-tag badge-buttercup">Playground Fun</div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-frame border-sky">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&auto=format&fit=crop&q=60" class="img-fluid" alt="Creative Workshops">
+                        <div class="gallery-tag badge-sky">Art & Creative Hours</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Ocean & Citrus Palette (Adoption Listings) -->
+    <section id="adoption" class="py-5 palette-ocean">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge badge-spearmint px-3 py-2 mb-2">New Beginnings</span>
+                <h2 class="section-title">Adoption & Foster Inquiries</h2>
+                <p class="section-subtitle col-lg-7 mx-auto">Open your family and home to a bright young mind. Connect with our counselors for ethical adoption procedures.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-7">
+                    <div class="card card-pop card-sugar-glow p-4 p-md-5">
+                        <h3 class="card-heading mb-2">Start an Adoption Inquiry</h3>
+                        <p class="card-desc mb-4">Share your contact details and our team will guide you through the private adoption process. Submitting this form is an inquiry, not a completed adoption.</p>
+                        <p class="small text-muted">Your name and phone number are shared only with administrators handling adoption inquiries.</p>
+                        <form id="adoptionInquiryForm">
+                            <div class="mb-3">
+                                <label for="adopterName" class="form-label fw-bold small">Your full name</label>
+                                <input id="adopterName" name="adopter_name" class="form-control" type="text" maxlength="20" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="adopterContact" class="form-label fw-bold small">Phone number</label>
+                                <input id="adopterContact" name="adopter_contact" class="form-control" type="tel" maxlength="15" autocomplete="tel" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="adoptionChildId" class="form-label fw-bold small">Child ID (optional)</label>
+                                <input id="adoptionChildId" name="child_id" class="form-control" type="number" min="1" inputmode="numeric" aria-describedby="adoptionChildHelp">
+                                <div id="adoptionChildHelp" class="form-text">Leave blank if you would like to discuss available options with our team.</div>
+                            </div>
+                            <div id="adoptionInquiryMessage" class="alert d-none" role="status"></div>
+                            <button id="adoptionInquirySubmit" type="submit" class="btn btn-buttercup w-100 py-2">Submit Private Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Donation Information -->
+    <section id="donation" class="py-5 palette-golden">
+        <div class="container text-center">
+            <span class="badge badge-coral-fizz px-3 py-2 mb-2">Support Us</span>
+            <h2 class="section-title">Support HopeHaven</h2>
+            <p class="section-subtitle mb-4"><strong>We currently accept cash donations in person and donated items. Online payments are not available. Please contact us to arrange a donation.</strong></p>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card card-pop card-coral-glow p-4 h-100">
+                        <div class="contact-icon bg-coral-fizz text-white mx-auto mb-3"><i class="bi bi-geo-alt-fill"></i></div>
+                        <h3 class="card-heading">Visit Us</h3>
+                        <p class="card-desc mb-0">No. 55, BDS Gardens, Kothanur Post, Bangalore, India</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pop card-spearmint-glow p-4 h-100">
+                        <div class="contact-icon bg-spearmint text-dark mx-auto mb-3"><i class="bi bi-telephone-fill"></i></div>
+                        <h3 class="card-heading">Call Us</h3>
+                        <p class="card-desc mb-0">
+                            <a href="tel:+919741379444">+91 97413 79444</a><br>
+                            <a href="tel:+918028445172">080 284 45172</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pop card-sky-glow p-4 h-100">
+                        <div class="contact-icon bg-sky-blue text-white mx-auto mb-3"><i class="bi bi-envelope-fill"></i></div>
+                        <h3 class="card-heading">Email Us</h3>
+                        <p class="card-desc mb-0"><a href="mailto:care@hopehavenhome.org">care@hopehavenhome.org</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Ocean & Spearmint Palette (Volunteering & Visits) -->
+    <section id="engage" class="py-5 palette-ocean">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge badge-sugar-plum px-3 py-2 mb-2">Get Involved</span>
+                    <h2 class="section-title text-start">Volunteer or Conduct a Workshop</h2>
+                    <p class="section-subtitle text-start mb-4">Share your knowledge, creativity, and enthusiasm. We welcome guest storytellers, sports instructors, coders, and mentors.</p>
+                    
+                    <div class="engagement-perks">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="check-icon bg-spearmint text-dark me-3"><i class="bi bi-check-lg"></i></div>
+                            <div class="card-desc"><strong>Weekend Visits:</strong> Spend time playing board games and celebrating milestones.</div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="check-icon bg-coral-fizz text-white me-3"><i class="bi bi-check-lg"></i></div>
+                            <div class="card-desc"><strong>Skill Workshops:</strong> Run art, drama, robotics, or public speaking courses.</div>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="check-icon bg-sky-blue text-white me-3"><i class="bi bi-check-lg"></i></div>
+                            <div class="card-desc"><strong>Academic Guidance:</strong> Offer tuitions in English, Math, or Science.</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card card-pop card-buttercup-glow p-4 p-md-5">
+                        <h3 class="mb-4 text-center card-heading">Book a Session</h3>
+                        <form id="engagementForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold small">Full Name</label>
+                                    <input type="text" id="engName" name="full_name" class="form-control" placeholder="Jane Doe" maxlength="100" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold small">Email Address</label>
+                                    <input type="email" id="engEmail" name="email" class="form-control" placeholder="jane@example.com" maxlength="254" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold small">Phone Number</label>
+                                    <input type="tel" id="engPhone" name="phone_number" class="form-control" placeholder="+91 98765 43210" maxlength="20" autocomplete="tel" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold small">Engagement Type</label>
+                                    <select id="engType" name="engagement_type" class="form-select" required>
+                                        <option value="visit">General Day Visit</option>
+                                        <option value="workshop">Conduct a Workshop</option>
+                                        <option value="volunteer">Volunteer Teaching</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold small">Preferred Date</label>
+                                    <input type="date" id="engDate" name="preferred_date" class="form-control" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-bold small">Plan Overview</label>
+                                    <textarea id="engMessage" name="plan_overview" class="form-control" rows="3" maxlength="2000" placeholder="Tell us what activity you'd like to organize..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div id="engagementMessage" class="alert d-none mb-0" role="status"></div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button id="engagementSubmit" type="submit" class="btn btn-coral w-100 py-2">Submit Application</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Carnival Palette (DBMS Portal) -->
+    <section id="admin-portal" class="py-5 palette-carnival">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="badge badge-buttercup px-3 py-2 mb-2">Live DBMS Interface</span>
+                <h2 class="section-title">Database Administration Portal</h2>
+                <p class="section-subtitle">Records are loaded from MySQL and refresh automatically every 10 seconds.</p>
+                <div id="loginNotice" class="alert alert-warning" role="status">
+                    Sign in to view database records. Only admins can make changes.
+                    <a href="login.html" class="alert-link">Sign in</a>
+                </div>
+                <div id="signedInNotice" class="alert alert-success d-none" role="status">
+                    <span id="signedInName"></span>
+                    <button class="btn btn-sm btn-outline-success ms-2" id="logoutButton" type="button">Sign out</button>
+                </div>
+                <p id="integrityNotice" class="small text-muted d-none">
+                    Admin changes save as database transactions. If another admin edits a record first, the latest data is loaded and you must reopen the record before retrying. Invalid values and duplicate or linked records are rejected by the API/database.
+                </p>
+                <div id="apiStatus" class="alert alert-info d-none" role="status"></div>
+            </div>
+
+            <!-- Tab Buttons -->
+            <ul class="nav nav-pills justify-content-center gap-2 mb-4" id="dbmsTabs">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-target="#studentsTab" data-bs-toggle="pill">
+                        <i class="bi bi-people-fill me-1"></i> Children
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-target="#healthRecordsTab" data-bs-toggle="pill">
+                        <i class="bi bi-heart-pulse-fill me-1"></i> Health Records
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-target="#staffTab" data-bs-toggle="pill">
+                        <i class="bi bi-person-badge-fill me-1"></i> Staff Members
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-target="#donationsTab" data-bs-toggle="pill">
+                        <i class="bi bi-cash-stack me-1"></i> Donations Log
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-target="#donorsTab" data-bs-toggle="pill">
+                        <i class="bi bi-person-heart me-1"></i> Donors
+                    </button>
+                </li>
+                <li class="nav-item" id="adoptionRecordsNav">
+                    <button class="nav-link" data-bs-target="#adoptionRecordsTab" data-bs-toggle="pill">
+                        <i class="bi bi-house-heart me-1"></i> Adoptions
+                    </button>
+                </li>
+                <li class="nav-item" id="engagementSessionsNav">
+                    <button class="nav-link" data-bs-target="#engagementSessionsTab" data-bs-toggle="pill">
+                        <i class="bi bi-calendar-check me-1"></i> Session Requests
+                    </button>
+                </li>
+                <li class="nav-item" id="reportsNav">
+                    <button class="nav-link" data-bs-target="#reportsTab" data-bs-toggle="pill">
+                        <i class="bi bi-bar-chart-fill me-1"></i> Reports
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Table Card Container -->
+            <div class="card card-pop card-white-solid p-4">
+                <div class="tab-content">
+                    
+                    <!-- Children Table -->
+                    <div class="tab-pane fade show active" id="studentsTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Enrolled Children Table</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('children')"><i class="bi bi-plus-lg me-1"></i> Add Child</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="studentsTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Name</th>
+                                        <th>Age</th>
+                                        <th>Gender</th>
+                                        <th>Status</th>
+                                        <th>Admission Date</th>
+                                        <th class="private-column">Email</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Health Records Table -->
+                    <div class="tab-pane fade" id="healthRecordsTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Children's Health Records</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('health_records')"><i class="bi bi-plus-lg me-1"></i> Add Health Record</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="healthRecordsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Record ID</th>
+                                        <th>Child ID</th>
+                                        <th>Checkup Date</th>
+                                        <th>Health Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Staff Table -->
+                    <div class="tab-pane fade" id="staffTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Operational Caretakers Table</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('staff')"><i class="bi bi-plus-lg me-1"></i> Add Staff</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="staffTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Name</th>
+                                        <th>Role</th>
+                                        <th class="private-column">Office Phone</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Donations Log -->
+                    <div class="tab-pane fade" id="donationsTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Financial Donations Log</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('donations')"><i class="bi bi-plus-lg me-1"></i> Add Donation</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="donationsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Transaction ID</th>
+                                        <th>Donor ID</th>
+                                        <th>Donation Type</th>
+                                        <th>Amount (INR)</th>
+                                        <th>Date</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="donorsTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Donor Directory</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('donors')"><i class="bi bi-plus-lg me-1"></i> Add Donor</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="donorsTable">
+                                <thead><tr><th>Donor ID</th><th>Name</th><th class="private-column">Email</th><th>Action</th></tr></thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="adoptionRecordsTab">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-bold mb-0 text-dark">Adoption Records</h4>
+                            <button class="btn btn-sm btn-buttercup shadow-sm" onclick="openCreateModal('adoption')"><i class="bi bi-plus-lg me-1"></i> Add Adoption Record</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="adoptionsTable">
+                                <thead><tr>
+                                    <th>Adoption ID</th>
+                                    <th>Child ID</th>
+                                    <th class="adoption-private-column">Adopter</th>
+                                    <th class="adoption-private-column">Contact</th>
+                                    <th>Status</th>
+                                    <th>Submitted</th>
+                                    <th>Adoption Date</th>
+                                    <th>Action</th>
+                                </tr></thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="engagementSessionsTab">
+                        <h4 class="fw-bold mb-3 text-dark">Session Requests</h4>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table" id="engagementSessionsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Request ID</th>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>Phone</th>
+                                        <th>Engagement Type</th>
+                                        <th>Preferred Date</th>
+                                        <th>Plan Overview</th>
+                                        <th>Submitted</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="reportsTab">
+                        <h4 class="fw-bold mb-3 text-dark">Database Reports</h4>
+                        <div id="reportError" class="alert alert-danger d-none" role="alert"></div>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <div class="card card-sky-glow p-3 h-100">
+                                    <small class="text-muted">Active Children</small>
+                                    <strong class="fs-3" id="reportActiveChildren">—</strong>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card card-buttercup-glow p-3 h-100">
+                                    <small class="text-muted">Pending Adoption Inquiries</small>
+                                    <strong class="fs-3" id="reportPendingAdoptions">—</strong>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card card-spearmint-glow p-3 h-100">
+                                    <small class="text-muted">Recorded Cash Donations</small>
+                                    <strong class="fs-3" id="reportCashTotal">—</strong>
+                                    <span class="small text-muted" id="reportCashCount"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card card-white-solid p-3 h-100">
+                                    <small class="text-muted">Average Cash Donation</small>
+                                    <strong id="reportAverageDonation">—</strong>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card card-white-solid p-3 h-100">
+                                    <small class="text-muted">Active Children Without Approved Adoption</small>
+                                    <strong id="reportChildrenWithoutAdoption">—</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold text-dark">Donations by Type</h5>
+                        <div class="table-responsive mb-4">
+                            <table class="table align-middle custom-table">
+                                <thead><tr><th>Type</th><th>Count</th><th>Total Amount (INR)</th></tr></thead>
+                                <tbody id="reportDonationTypes"></tbody>
+                            </table>
+                        </div>
+                        <h5 class="fw-bold text-dark">Adoption Report (joined with children)</h5>
+                        <div class="table-responsive mb-4">
+                            <table class="table align-middle custom-table">
+                                <thead><tr><th>Request ID</th><th>Child</th><th>Adopter</th><th>Contact</th><th>Status</th><th>Submitted</th><th>Adoption Date</th></tr></thead>
+                                <tbody id="reportAdoptions"></tbody>
+                            </table>
+                        </div>
+                        <h5 class="fw-bold text-dark">Donation Report (joined with donors)</h5>
+                        <div class="table-responsive">
+                            <table class="table align-middle custom-table">
+                                <thead><tr><th>Donation ID</th><th>Donor</th><th>Type</th><th>Amount (INR)</th><th>Date</th></tr></thead>
+                                <tbody id="reportDonations"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: Golden Glow & Coral Palette (Contact Us) -->
+    <section id="contact" class="py-5 palette-golden">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-8 mx-auto">
+                    <span class="badge badge-coral-fizz px-3 py-2 mb-2">Reach Out</span>
+                    <h2 class="section-title text-start">Get In Touch</h2>
+                    <p class="section-subtitle text-start mb-4">Have questions about adoptions, CSR partnerships, or visits? Our administration is here to assist you.</p>
+                    
+                    <div class="contact-info-item d-flex align-items-center mb-3">
+                        <div class="contact-icon bg-coral-fizz text-white me-3"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div>
+                            <strong class="text-dark">Location</strong>
+                            <p class="mb-0 card-desc">No. 55, BDS Gardens, Kothanur Post, Bangalore, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item d-flex align-items-center mb-3">
+                        <div class="contact-icon bg-sky-blue text-white me-3"><i class="bi bi-telephone-fill"></i></div>
+                        <div>
+                            <strong class="text-dark">Phone</strong>
+                            <p class="mb-0 card-desc">+91 97413 79444 / 080 284 45172</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item d-flex align-items-center">
+                        <div class="contact-icon bg-spearmint text-dark me-3"><i class="bi bi-envelope-fill"></i></div>
+                        <div>
+                            <strong class="text-dark">Email</strong>
+                            <p class="mb-0 card-desc">care@hopehavenhome.org</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-custom text-center py-4">
+        <div class="container">
+            <p class="mb-1 fw-bold text-dark">&copy; 2026 HopeHaven Orphanage & Care Trust. All rights reserved.</p>
+            <small class="text-muted">Built with compassion to support child welfare and transparent donor administration.</small>
+        </div>
+    </footer>
+
+    <!-- Universal Add Entity Modal (DBMS) -->
+    <div class="modal fade" id="createEntityModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content card-buttercup-glow p-3 border-0 rounded-4 shadow-lg">
+                <div class="modal-header border-0">
+                    <h4 class="modal-title fw-bold text-dark" id="createModalTitle">Add Record</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="createEntityForm">
+                        <div id="createEntityFields"></div>
+                        <div id="createEntityError" class="alert alert-danger d-none" role="alert"></div>
+                        <button type="submit" class="btn btn-buttercup w-100 mt-3 py-2">Save to Database</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Application Logic -->
+    <script src="app.js"></script>
+
+</body>
+</html>
